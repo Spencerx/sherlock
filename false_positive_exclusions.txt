@@ -3,12 +3,12 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
-Carbonmade
+Blogger
 Championat
 Chatujme.cz
 Codolio
 Discord.bio
+Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -20,6 +20,7 @@ Memrise
 ObservableHQ
 Odysee
 OurDJTalk
+Outgress
 PCGamer
 Rarible
 Realmeye
@@ -34,6 +35,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
